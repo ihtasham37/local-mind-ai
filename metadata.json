@@ -1,0 +1,6 @@
+{
+  "name": "LocalMind AI",
+  "description": "Offline AI assistant running locally on your device.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
