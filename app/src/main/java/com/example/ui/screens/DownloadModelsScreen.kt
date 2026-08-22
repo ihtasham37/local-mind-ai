@@ -193,7 +193,9 @@ fun DownloadModelsScreenComposable(
     Column(
         modifier = Modifier
             .fillMaxSize()
-            .systemBarsPadding()
+            .statusBarsPadding()
+            .navigationBarsPadding()
+            .imePadding()
     ) {
         // Top Bar
         Row(

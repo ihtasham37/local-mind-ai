@@ -16,5 +16,8 @@ data class MessageEntity(
     val conversationId: Long,
     val isUser: Boolean,
     val text: String,
-    val timestamp: Long
+    val timestamp: Long,
+    val attachmentName: String? = null,
+    val attachmentType: String? = null,
+    val attachmentUri: String? = null
 )
